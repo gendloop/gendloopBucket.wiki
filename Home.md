@@ -39,7 +39,7 @@ scoop bucket add php https://github.com/ScoopInstaller/PHP
 scoop bucket add versions https://github.com/ScoopInstaller/Versions
 ```
 
-## 安装 Apps
+## 三. 安装 Apps
 
 ### gendloopBucket
 
@@ -148,7 +148,7 @@ scoop install versions/googlechrome-beta
 scoop install versions/snipaste-beta
 ```
 
-## 安装 Installers
+## 四. 安装 Installers
 
 ```powershell
 scoop install gendloopBucket/sogouwubi
