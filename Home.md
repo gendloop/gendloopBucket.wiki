@@ -20,8 +20,10 @@ scoop config proxy 127.0.0.1:10809
 
 # 安装基本软件
 scoop install gendloopBucket/7zip
-scoop install aria2
-scoop install git
+scoop install main/aria2
+scoop install main/git
+scoop install extras/windowsdesktop-runtime@6.0.15
+scoop install extras/v2rayn
 ```
 
 ## 二. 添加 Buckets
@@ -77,8 +79,6 @@ scoop install extras/vscode
 scoop install extras/wechat
 scoop install extras/wpsoffice
 scoop install extras/shadowsocks
-scoop install extras/windowsdesktop-runtime@6.0.15
-scoop install extras/v2rayn
 scoop install extras/spacesniffer
 scoop install extras/musescore
 scoop install extras/cloudcompare
