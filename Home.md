@@ -45,9 +45,8 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 ## 三. 安装 Apps
 
-### gendloopBucket
-
 ```powershell
+# gendloopBucket
 scoop install gendloopBucket/fastgithub
 scoop install gendloopBucket/geek
 scoop install gendloopBucket/IObitUnlocker
@@ -60,11 +59,7 @@ scoop install gendloopBucket/ALiCloudDisk
 scoop install gendloopBucket/EdgeGo
 scoop install gendloopBucket/BeyondCompare
 
-```
-
-### extras
-
-```powershell
+# extras
 scoop install extras/everything
 scoop install extras/fastcopy
 scoop install extras/imageglass
@@ -87,25 +82,13 @@ scoop install extras/musescore
 scoop install extras/cloudcompare
 scoop install extras/putty
 
-```
+# games
 
-### games
-
-```powershell
-
-```
-
-### java
-
-```powershell
+# java
 scoop install java/oraclejre8
 scoop install java/openjdk11
 
-```
-
-### main
-
-```powershell
+# main
 scoop install main/aliyun
 scoop install main/aria2
 scoop install main/cmake
@@ -120,37 +103,17 @@ scoop install main/jenkins
 scoop install main/docker
 scoop install main/syncthing
 
-```
+# nerd-fonts
 
-### nerd-fonts
+# nirsoft
 
-```powershell
-
-```
-
-### nirsoft
-
-```powershell
-
-```
-
-### nonportable
-
-```powershell
+# nonportable
 scoop install nonportable/notepadplusplus-np
 scoop install nonportable/winrar-np
 
-```
+# php
 
-### php
-
-```powershell
-
-```
-
-### versions
-
-```powershell
+# versions
 scoop install versions/googlechrome-beta
 scoop install versions/snipaste-beta
 
