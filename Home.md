@@ -98,8 +98,8 @@ scoop install extras/putty
 ### java
 
 ```powershell
-scoop install java/openjdk11
 scoop install java/oraclejre8
+scoop install java/openjdk11
 
 ```
 
