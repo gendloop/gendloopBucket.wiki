@@ -15,15 +15,15 @@ iwr -useb get.scoop.sh | iex
 Start-Process powershell.exe -Verb RunAs -ArgumentList "-Command", `
 "Add-MpPreference -ExclusionPath `"$($env:programdata)\Scoop`", `"$($env:SCOOP)`""
 
-# 设置代理
-scoop config proxy 127.0.0.1:10809
-
 # 安装基本软件
 scoop install gendloopBucket/7zip
 scoop install main/aria2
 scoop install main/git
 scoop install extras/windowsdesktop-runtime@6.0.15
 scoop install extras/v2rayn
+
+# 设置代理
+scoop config proxy 127.0.0.1:10809
 
 ```
 
