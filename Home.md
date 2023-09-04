@@ -24,6 +24,7 @@ scoop install main/aria2
 scoop install main/git
 scoop install extras/windowsdesktop-runtime@6.0.15
 scoop install extras/v2rayn
+
 ```
 
 ## 二. 添加 Buckets
@@ -39,6 +40,7 @@ scoop bucket add nirsoft https://github.com/kodybrown/scoop-nirsoft
 scoop bucket add nonportable https://github.com/ScoopInstaller/Nonportable
 scoop bucket add php https://github.com/ScoopInstaller/PHP
 scoop bucket add versions https://github.com/ScoopInstaller/Versions
+
 ```
 
 ## 三. 安装 Apps
@@ -57,6 +59,7 @@ scoop install gendloopBucket/YuQue
 scoop install gendloopBucket/ALiCloudDisk
 scoop install gendloopBucket/EdgeGo
 scoop install gendloopBucket/BeyondCompare
+
 ```
 
 ### extras
@@ -83,6 +86,7 @@ scoop install extras/spacesniffer
 scoop install extras/musescore
 scoop install extras/cloudcompare
 scoop install extras/putty
+
 ```
 
 ### games
@@ -96,6 +100,7 @@ scoop install extras/putty
 ```powershell
 scoop install java/openjdk11
 scoop install java/oraclejre8
+
 ```
 
 ### main
@@ -114,6 +119,7 @@ scoop install main/python
 scoop install main/jenkins
 scoop install main/docker
 scoop install main/syncthing
+
 ```
 
 ### nerd-fonts
@@ -133,6 +139,7 @@ scoop install main/syncthing
 ```powershell
 scoop install nonportable/notepadplusplus-np
 scoop install nonportable/winrar-np
+
 ```
 
 ### php
@@ -146,31 +153,40 @@ scoop install nonportable/winrar-np
 ```powershell
 scoop install versions/googlechrome-beta
 scoop install versions/snipaste-beta
+
 ```
 
 ## 四. 安装 Installers
 
 ```powershell
 scoop install gendloopBucket/sogouwubi
+
 ```
 ```powershell
 scoop install gendloopBucket/chatbox
+
 ```
 ```powershell
 scoop install gendloopBucket/VS_2017_Community
+
 ```
 ```powershell
 scoop install gendloopBucket/synergy
+
 ```
 ```powershell
 scoop install gendloopBucket/PotPlayer
+
 ```
 ```powershell
 scoop install gendloopBucket/Quicker
+
 ```
 ```powershell
 scoop install gendloopBucket/TencentMeeting
+
 ```
 ```powershell
 scoop install gendloopBucket/AnLink
+
 ```
