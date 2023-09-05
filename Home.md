@@ -1,6 +1,10 @@
 Welcome to the gendloopBucket wiki!
 
-## 一. 安装 Scoop
+## 一. 设置代理
+
+* win11: win => 设置 => 网络和Internet => 代理 => 手动设置代理 => IP:Port => 保存
+
+## 二. 安装 Scoop
 
 ```powershell
 # 设置安装位置
@@ -27,7 +31,7 @@ scoop config proxy 127.0.0.1:10809
 
 ```
 
-## 二. 添加 Buckets
+## 三. 添加 Buckets
 
 ```powershell
 scoop bucket add gendloopBucket https://github.com/gendloop/gendloopBucket
@@ -43,7 +47,7 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 ```
 
-## 三. 安装 Apps
+## 四. 安装 Apps
 
 ```powershell
 # gendloopBucket
@@ -119,7 +123,7 @@ scoop install versions/snipaste-beta
 
 ```
 
-## 四. 安装 Installers
+## 五. 安装 Installers
 
 ```powershell
 scoop install gendloopBucket/sogouwubi
