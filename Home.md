@@ -156,3 +156,8 @@ scoop install gendloopBucket/TencentMeeting
 scoop install gendloopBucket/AnLink
 
 ```
+```powershell
+scoop install gendloopBucket/Xshell
+
+```
+
