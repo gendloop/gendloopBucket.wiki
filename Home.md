@@ -1,4 +1,4 @@
-Welcome to the gendloopBucket wiki!
+汇总个人需要用到的 免费/破解软件, 有条件请支持正版. 
 
 ## 一. 设置代理 (没有可跳过)
 
