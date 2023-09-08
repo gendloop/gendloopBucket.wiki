@@ -1,6 +1,6 @@
 Welcome to the gendloopBucket wiki!
 
-## 一. 设置代理
+## 一. 设置代理 (没有可跳过)
 
 * win11: win => 设置 => 网络和Internet => 代理 => 手动设置代理 => IP:Port => 保存
 
@@ -25,7 +25,7 @@ scoop install main/aria2
 scoop install main/git
 scoop install gendloopBucket/v2rayN
 
-# 设置代理
+# 设置代理 (没有可跳过)
 scoop config proxy 127.0.0.1:10809
 
 ```
@@ -84,6 +84,7 @@ scoop install extras/spacesniffer
 scoop install extras/musescore
 scoop install extras/cloudcompare
 scoop install extras/putty
+scoop install extras/draw.io
 
 # games
 
