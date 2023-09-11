@@ -1,5 +1,9 @@
 汇总个人需要用到的 免费/破解软件, 有条件请支持正版. 
 https://zhuanlan.zhihu.com/p/609534833
+
+reg import "E:\UserApps\apps\vscode\current\install-context.reg"
+reg import "E:\UserApps\apps\vscode\current\install-associations.reg"
+
 ## 一. 设置代理 (没有可跳过)
 
 * win11: win => 设置 => 网络和Internet => 代理 => 手动设置代理 => IP:Port => 保存
