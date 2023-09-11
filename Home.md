@@ -13,7 +13,8 @@ $env:SCOOP='E:\UserApps'
 
 # 安装 scoop
 Set-ExecutionPolicy RemoteSigned -scope CurrentUser
-iwr -useb get.scoop.sh | iex
+# iwr -useb get.scoop.sh | iex
+Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://get.scoop.sh')
 
 # 添加排除路径
 Start-Process powershell.exe -Verb RunAs -ArgumentList "-Command", `
