@@ -177,5 +177,6 @@ scoop install gendloopBucket/Xshell
 ```powershell
 reg import "E:\UserApps\apps\vscode\current\install-context.reg"
 reg import "E:\UserApps\apps\vscode\current\install-associations.reg"
+scoop cache rm *
 
 ```
