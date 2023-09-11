@@ -1,12 +1,9 @@
-汇总个人需要用到的 免费/破解软件, 有条件请支持正版. 
-https://zhuanlan.zhihu.com/p/609534833
-
-reg import "E:\UserApps\apps\vscode\current\install-context.reg"
-reg import "E:\UserApps\apps\vscode\current\install-associations.reg"
+汇总个人需要用到的 免费|破解软件, 有条件请支持正版. 
 
 ## 一. 设置代理 (没有可跳过)
 
-* win11: win => 设置 => 网络和Internet => 代理 => 手动设置代理 => IP:Port => 保存
+1. win10|win11: win => 设置 => 网络和Internet => 代理 => 手动设置代理 => <ip>:<port> => 保存
+2. `scoop config proxy <ip>:<port>` 
 
 ## 二. 安装 Scoop
 
@@ -17,21 +14,26 @@ $env:SCOOP='E:\UserApps'
 
 # 安装 scoop
 Set-ExecutionPolicy RemoteSigned -scope CurrentUser
-# iwr -useb get.scoop.sh | iex
-iwr -useb get.scoop.sh -outfile 'install.ps1' .\install.ps1 -RunAsAdmin
+(iwr -useb get.scoop.sh | iex) -or (iwr -useb get.scoop.sh -outfile 'install.ps1' .\install.ps1 -RunAsAdmin)
 
 # 添加排除路径
 Start-Process powershell.exe -Verb RunAs -ArgumentList "-Command", `
 "Add-MpPreference -ExclusionPath `"$($env:programdata)\Scoop`", `"$($env:SCOOP)`""
 
 # 安装基本软件
-scoop install gendloopBucket/7zip
+scoop install main/7zip
 scoop install main/aria2
 scoop install main/git
-scoop install gendloopBucket/v2rayN
+scoop install main/sudo
 
-# 设置代理 (没有可跳过)
-scoop config proxy 127.0.0.1:10809
+# 设置aria2
+scoop config aria2-enabled true
+scoop config aria2-split 32
+scoop config aria2-max-connection-per-server 16
+scoop config aria2-min-split-size 4M
+
+# 或取消aria2
+scoop config aria2-enabled false
 
 ```
 
@@ -55,6 +57,9 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 ```powershell
 # gendloopBucket
+scoop uninstall 7zip
+scoop install gendloopBucket/7zip
+scoop install gendloopBucket/v2rayN
 scoop install gendloopBucket/fastgithub
 scoop install gendloopBucket/geek
 scoop install gendloopBucket/IObitUnlocker
@@ -167,3 +172,10 @@ scoop install gendloopBucket/Xshell
 
 ```
 
+## 六. 其他
+
+```powershell
+reg import "E:\UserApps\apps\vscode\current\install-context.reg"
+reg import "E:\UserApps\apps\vscode\current\install-associations.reg"
+
+```
