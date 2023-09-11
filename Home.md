@@ -88,7 +88,7 @@ scoop install extras/sharex
 scoop install extras/switchhosts
 scoop install extras/vscode
 scoop install extras/wechat
-scoop install extras/wpsoffice
+# scoop install extras/wpsoffice
 scoop install extras/shadowsocks
 scoop install extras/spacesniffer
 scoop install extras/musescore
