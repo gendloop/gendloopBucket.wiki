@@ -2,7 +2,7 @@
 
 ## 一. 设置代理 (没有可跳过)
 
-1. win10|win11: win => 设置 => 网络和Internet => 代理 => 手动设置代理 => <ip>:<port> => 保存
+1. win10|win11: win => 设置 => 网络和Internet => 代理 => 手动设置代理 => `<ip>:<port>`  => 保存
 2. `scoop config proxy <ip>:<port>` 
 
 ## 二. 安装 Scoop
