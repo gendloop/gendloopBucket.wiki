@@ -111,7 +111,7 @@ scoop install main/dark
 scoop install main/innounp
 scoop install main/mysql
 scoop install main/nodejs
-scoop install main/perl
+scoop install main/perl@5.32.1.1
 scoop install main/python
 scoop install main/jenkins
 scoop install main/docker
