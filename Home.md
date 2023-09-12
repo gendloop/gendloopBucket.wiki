@@ -175,8 +175,21 @@ scoop install gendloopBucket/Xshell
 ## 六. 其他
 
 ```powershell
+# vscode
 reg import "E:\UserApps\apps\vscode\current\install-context.reg"
 reg import "E:\UserApps\apps\vscode\current\install-associations.reg"
+
+# git
+reg import "E:\UserApps\apps\git\current\install-context.reg"
+reg import "E:\UserApps\apps\git\current\install-file-associations.reg"
+git config --global user.name gendloop # change to yours
+git config --global user.email gendloop@163.com # change to yours
+git config --global http.sslVerify false
+git config --global http.https://github.com.proxy localhost:10809 # change to yours
+git config --global https.https://github.com.proxy localhost:10809 # change to yours
+
+# scoop
 scoop cache rm *
+
 
 ```
