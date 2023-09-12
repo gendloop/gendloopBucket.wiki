@@ -59,6 +59,8 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 ## 四. 安装 Apps
 
+# 根据个人需要安装
+
 ```powershell
 # gendloopBucket
 scoop uninstall 7zip
