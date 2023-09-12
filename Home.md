@@ -6,7 +6,7 @@
     1. win10|win11: win => 设置 => 网络和Internet => 代理 => 手动设置代理 => `<ip>:<port>`  => 保存
     2. `scoop config proxy <ip>:<port>`   
 2. 方式二
-    1. 直接打开 [v2rayN](https://github.com/gendloop/v2rayN)
+    1. 下载 [v2rayN](https://github.com/gendloop/v2rayN), 打开 v2rayN.exe
     2. `scoop config proxy localhost:10809` 
 
 ## 二. 安装 Scoop
