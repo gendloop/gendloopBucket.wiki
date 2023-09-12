@@ -141,6 +141,8 @@ scoop install versions/snipaste-beta
 
 ## 五. 安装 Installers
 
+> 根据个人需要安装
+
 ```powershell
 scoop install gendloopBucket/sogouwubi
 
@@ -180,6 +182,8 @@ scoop install gendloopBucket/Xshell
 
 ## 六. 其他
 
+> 配置等
+
 ```powershell
 # vscode
 reg import "E:\UserApps\apps\vscode\current\install-context.reg"
@@ -193,6 +197,7 @@ git config --global user.email gendloop@163.com # change to yours
 git config --global http.sslVerify false
 git config --global http.https://github.com.proxy localhost:10809 # change to yours
 git config --global https.https://github.com.proxy localhost:10809 # change to yours
+git config --global credential.helper manager-core
 
 # scoop
 scoop cache rm *
