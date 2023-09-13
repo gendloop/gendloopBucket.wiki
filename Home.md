@@ -77,6 +77,7 @@ scoop install gendloopBucket/YuQue
 scoop install gendloopBucket/ALiCloudDisk
 scoop install gendloopBucket/EdgeGo
 scoop install gendloopBucket/BeyondCompare
+scoop install gendloopBucket/glink
 
 # extras
 scoop install extras/everything
