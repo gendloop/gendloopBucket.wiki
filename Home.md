@@ -104,6 +104,7 @@ scoop install extras/musescore
 scoop install extras/cloudcompare
 scoop install extras/putty
 scoop install extras/draw.io
+scoop install extras/digikam
 
 # games
 
@@ -125,6 +126,9 @@ scoop install main/python
 scoop install main/jenkins
 scoop install main/docker
 scoop install main/syncthing
+scoop install main/tesseract
+sudo scoop install tesseract-languages
+scoop reset tesseract-languages
 
 # nerd-fonts
 
