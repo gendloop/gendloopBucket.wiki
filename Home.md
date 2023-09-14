@@ -1,13 +1,14 @@
-汇总个人需要用到的 免费|破解软件, 有条件请支持正版. 
+汇总个人需要用到的 windows下的 免费|破解 软件, 有条件请支持正版. 
 
 ## 一. 设置代理 (没有可跳过)
 
-1. 方式一
-    1. win10|win11: win => 设置 => 网络和 Internet => 代理 => 手动设置代理 => `<ip>:<port>`  => 保存
-    2. `scoop config proxy <ip>:<port>`   
-2. 方式二
+1. 方式一: 使用v2rayN
     1. 下载 [v2rayN](https://github.com/gendloop/v2rayN), 打开 v2rayN.exe
     2. `scoop config proxy localhost:10809` 
+  
+2. 方式二: 使用其他代理
+    1. win10|win11: win => 设置 => 网络和 Internet => 代理 => 手动设置代理 => `<ip>:<port>`  => 保存
+    2. `scoop config proxy <ip>:<port>` 
 
 ## 二. 安装 Scoop
 
