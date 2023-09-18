@@ -105,6 +105,7 @@ scoop install extras/cloudcompare
 scoop install extras/putty
 scoop install extras/draw.io
 scoop install extras/digikam
+scoop install extras/deskpins
 
 # games
 
