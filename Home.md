@@ -106,6 +106,7 @@ scoop install extras/putty
 scoop install extras/draw.io
 scoop install extras/digikam
 scoop install extras/deskpins
+scoop install extras/rufus
 
 # games
 
