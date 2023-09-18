@@ -80,6 +80,7 @@ scoop install gendloopBucket/ALiCloudDisk
 scoop install gendloopBucket/EdgeGo
 scoop install gendloopBucket/BeyondCompare
 scoop install gendloopBucket/glink
+scoop install gendloopBucket/Umi-OCR
 
 # extras
 scoop install extras/everything
@@ -207,6 +208,7 @@ git config --global http.sslVerify false
 git config --global http.https://github.com.proxy localhost:10809 # change to yours
 git config --global https.https://github.com.proxy localhost:10809 # change to yours
 git config --global credential.helper manager-core
+git config --global pull.rebase true
 
 # scoop
 scoop cache rm *
