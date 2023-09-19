@@ -81,6 +81,7 @@ scoop install gendloopBucket/EdgeGo
 scoop install gendloopBucket/BeyondCompare
 scoop install gendloopBucket/glink
 scoop install gendloopBucket/Umi-OCR
+scoop install gendloopBucket/sublime_text
 
 # extras
 scoop install extras/everything
