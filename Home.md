@@ -109,6 +109,9 @@ scoop install extras/draw.io
 scoop install extras/digikam
 scoop install extras/deskpins
 scoop install extras/rufus
+scoop install extras/openshot
+scoop install extras/blender
+scoop install extras/inkscape
 
 # games
 
@@ -133,6 +136,7 @@ scoop install main/syncthing
 scoop install main/tesseract
 sudo scoop install tesseract-languages
 scoop reset tesseract-languages
+scoop install main/ffmpeg
 
 # nerd-fonts
 
