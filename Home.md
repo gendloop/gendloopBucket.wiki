@@ -114,6 +114,7 @@ scoop install extras/rufus
 scoop install extras/openshot
 scoop install extras/blender
 scoop install extras/inkscape
+scoop install extras/emule
 
 # games
 
