@@ -83,6 +83,7 @@ scoop install gendloopBucket/glink
 scoop install gendloopBucket/Umi-OCR
 scoop install gendloopBucket/sublime_text
 scoop install gendloopBucket/DingTalk
+scoop install gendloopBucket/FileConverter
 
 # extras
 scoop install extras/everything
