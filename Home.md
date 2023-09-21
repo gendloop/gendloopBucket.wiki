@@ -195,6 +195,10 @@ scoop install gendloopBucket/AnLink
 scoop install gendloopBucket/Xshell
 
 ```
+```powershell
+scoop install gendloopBucket/DingTalk
+
+```
 
 ## 六. 其他
 
