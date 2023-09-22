@@ -84,8 +84,6 @@ scoop install gendloopBucket/BeyondCompare
 scoop install gendloopBucket/glink
 scoop install gendloopBucket/Umi-OCR
 scoop install gendloopBucket/sublime_text
-scoop install gendloopBucket/DingTalk
-scoop install gendloopBucket/FileConverter
 
 ```
 
@@ -246,6 +244,10 @@ scoop install gendloopBucket/Xshell
 ```
 ```powershell
 scoop install gendloopBucket/DingTalk
+
+```
+```powershell
+scoop install gendloopBucket/FileConverter
 
 ```
 
