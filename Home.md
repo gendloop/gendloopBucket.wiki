@@ -114,7 +114,6 @@ scoop install extras/rufus
 scoop install extras/openshot
 scoop install extras/blender
 scoop install extras/inkscape
-scoop install extras/emule
 
 # games
 
@@ -147,8 +146,8 @@ scoop install main/doxygen
 # nirsoft
 
 # nonportable
-scoop install nonportable/notepadplusplus-np
-scoop install nonportable/winrar-np
+sudo scoop install nonportable/notepadplusplus-np
+sudo scoop install nonportable/winrar-np
 
 # php
 
