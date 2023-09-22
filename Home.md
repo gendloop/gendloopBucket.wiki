@@ -28,9 +28,9 @@ Start-Process powershell.exe -Verb RunAs -ArgumentList "-Command", `
 
 # 安装基本软件
 scoop install main/7zip
-scoop install main/aria2
 scoop install main/git
 scoop install main/sudo
+scoop install main/aria2
 
 # 设置aria2
 scoop config aria2-enabled true
