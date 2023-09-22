@@ -123,15 +123,26 @@ scoop install extras/blender
 scoop install extras/inkscape
 
 ```
+
 ### games
 
 ```powershell
+# games
+
 ```
 
+### java
+
+```powershell
 # java
 scoop install java/oraclejre8
 scoop install java/openjdk11
 
+```
+
+### main
+
+```powershell
 # main
 scoop install main/aliyun
 scoop install main/aria2
@@ -152,16 +163,41 @@ scoop reset tesseract-languages
 scoop install main/ffmpeg
 scoop install main/doxygen
 
+```
+
+### nerd-fonts
+
+```powershell
 # nerd-fonts
 
+```
+
+### nirsoft
+
+```powershell
 # nirsoft
 
+```
+
+### nonportable
+
+```powershell 
 # nonportable
 sudo scoop install nonportable/notepadplusplus-np
 sudo scoop install nonportable/winrar-np
 
+```
+
+### php
+
+```powershell
 # php
 
+```
+
+### versions
+
+```powershell
 # versions
 scoop install versions/googlechrome-beta
 scoop install versions/snipaste-beta
