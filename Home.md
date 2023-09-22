@@ -63,6 +63,8 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 > 根据个人需要安装
 
+### gendloopBucket
+
 ```powershell
 # gendloopBucket
 scoop uninstall 7zip
@@ -85,6 +87,11 @@ scoop install gendloopBucket/sublime_text
 scoop install gendloopBucket/DingTalk
 scoop install gendloopBucket/FileConverter
 
+```
+
+### extras
+
+```powershell
 # extras
 scoop install extras/everything
 scoop install extras/fastcopy
@@ -115,7 +122,11 @@ scoop install extras/openshot
 scoop install extras/blender
 scoop install extras/inkscape
 
-# games
+```
+### games
+
+```powershell
+```
 
 # java
 scoop install java/oraclejre8
