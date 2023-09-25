@@ -268,7 +268,7 @@ git config --global user.email gendloop@163.com # change to yours
 git config --global http.sslVerify false
 git config --global http.https://github.com.proxy localhost:10809 # change to yours
 git config --global https.https://github.com.proxy localhost:10809 # change to yours
-git config --global credential.helper manager-core
+git config --global credential.helper manager
 git config --global pull.rebase true
 
 # scoop
