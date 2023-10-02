@@ -250,6 +250,10 @@ scoop install gendloopBucket/DingTalk
 scoop install gendloopBucket/FileConverter
 
 ```
+```powershell
+scoop install gendloopBucket/WeGame
+
+```
 
 ## 六. 其他
 
