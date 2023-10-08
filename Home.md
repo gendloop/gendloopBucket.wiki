@@ -120,6 +120,10 @@ scoop install extras/openshot
 scoop install extras/blender
 scoop install extras/inkscape
 scoop install extras/rustdesk
+scoop install extras/keepass
+scoop intall extras/keepass-plugin-keetraytotp
+scoop install extras/keepass-plugin-keepasshttp
+
 
 ```
 
@@ -253,6 +257,26 @@ scoop install gendloopBucket/FileConverter
 ```
 ```powershell
 scoop install gendloopBucket/WeGame
+
+```
+```powershell
+scoop install gendloopBucket/HuoRong
+
+```
+```powershell
+scoop install gendloopBucket/LeidianSimulator
+
+```
+```powershell
+scoop install gendloopBucket/Sun
+
+```
+```powershell
+scoop install gendloopBucket/BaiduNetDisk
+
+```
+```powershell
+scoop install gendloopBucket/wps
 
 ```
 
