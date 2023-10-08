@@ -121,8 +121,9 @@ scoop install extras/blender
 scoop install extras/inkscape
 scoop install extras/rustdesk
 scoop install extras/keepass
-scoop intall extras/keepass-plugin-keetraytotp
+scoop install extras/keepass-plugin-keetraytotp
 scoop install extras/keepass-plugin-keepasshttp
+scoop install extras/keepass-plugin-webautotype
 
 
 ```
