@@ -150,6 +150,9 @@ sudo scoop install tesseract-languages
 scoop reset tesseract-languages
 scoop install main/ffmpeg
 scoop install main/doxygen
+scoop install main/jq
+scoop install main/ruby
+
 
 ```
 
