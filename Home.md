@@ -65,28 +65,7 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 ### gendloopBucket
 
-```powershell
-# gendloopBucket
-scoop uninstall 7zip
-scoop install gendloopBucket/7zip
-scoop install gendloopBucket/v2rayN
-scoop install gendloopBucket/fastgithub
-scoop install gendloopBucket/geek
-scoop install gendloopBucket/IObitUnlocker
-scoop install gendloopBucket/KMS
-scoop install gendloopBucket/NeatDM
-scoop install gendloopBucket/steamcommunity
-scoop install gendloopBucket/Typora
-scoop install gendloopBucket/YuQue
-scoop install gendloopBucket/ALiCloudDisk
-scoop install gendloopBucket/EdgeGo
-scoop install gendloopBucket/BeyondCompare
-scoop install gendloopBucket/glink
-scoop install gendloopBucket/Umi-OCR
-scoop install gendloopBucket/sublime_text
-scoop install gendloopBucket/ListaryPro
-
-```
+[gendloopApps](https://github.com/gendloop/gendloopApps) 
 
 ### extras
 
@@ -125,7 +104,11 @@ scoop install extras/keepass
 scoop install extras/keepass-plugin-keetraytotp
 scoop install extras/keepass-plugin-keepasshttp
 scoop install extras/keepass-plugin-webautotype
-
+scoop install extras/obs-studio
+scoop install extras/landrop
+scoop install extras/qtranslate
+scoop install extras/dismplusplus
+scoop install extras/hwinfo
 
 ```
 
@@ -209,80 +192,7 @@ scoop install versions/snipaste-beta
 
 ```
 
-## 五. 安装 Installers
-
-> 根据个人需要安装
-
-```powershell
-scoop install gendloopBucket/sogouwubi
-
-```
-```powershell
-scoop install gendloopBucket/chatbox
-
-```
-```powershell
-scoop install gendloopBucket/VS_2017_Community
-
-```
-```powershell
-scoop install gendloopBucket/synergy
-
-```
-```powershell
-scoop install gendloopBucket/PotPlayer
-
-```
-```powershell
-scoop install gendloopBucket/Quicker
-
-```
-```powershell
-scoop install gendloopBucket/TencentMeeting
-
-```
-```powershell
-scoop install gendloopBucket/AnLink
-
-```
-```powershell
-scoop install gendloopBucket/Xshell
-
-```
-```powershell
-scoop install gendloopBucket/DingTalk
-
-```
-```powershell
-scoop install gendloopBucket/FileConverter
-
-```
-```powershell
-scoop install gendloopBucket/WeGame
-
-```
-```powershell
-scoop install gendloopBucket/HuoRong
-
-```
-```powershell
-scoop install gendloopBucket/LeidianSimulator
-
-```
-```powershell
-scoop install gendloopBucket/Sun
-
-```
-```powershell
-scoop install gendloopBucket/BaiduNetDisk
-
-```
-```powershell
-scoop install gendloopBucket/wps
-
-```
-
-## 六. 其他
+## 五. 其他
 
 > 配置等
 
