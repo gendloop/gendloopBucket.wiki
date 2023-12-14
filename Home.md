@@ -104,6 +104,7 @@ scoop install extras/landrop
 scoop install extras/qtranslate
 scoop install extras/dismplusplus
 scoop install extras/hwinfo
+scoop install extras/deskreen
 
 ```
 
