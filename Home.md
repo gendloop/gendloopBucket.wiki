@@ -68,8 +68,9 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 # extras
 scoop install extras/everything
 scoop install extras/fastcopy
+# scoop install extras/freecad => scoop install gendloopBucket/FreeCAD
 scoop install extras/imageglass
-# scoop install extras/listary
+# scoop install extras/listary => scoop install gendloopBucket/ListaryPro
 scoop install extras/motrix
 scoop install extras/ndm
 scoop install extras/nsis
@@ -81,8 +82,9 @@ scoop install extras/sharex
 scoop install extras/switchhosts
 scoop install extras/vscode
 scoop install extras/wechat
-# scoop install extras/wpsoffice
+# scoop install extras/wpsoffice => scoop install gendloopBucket/wps
 scoop install extras/shadowsocks
+# scoop install extras/v2rayn => scoop install gendloopBucket/v2rayN
 scoop install extras/spacesniffer
 scoop install extras/musescore
 scoop install extras/cloudcompare
@@ -96,9 +98,9 @@ scoop install extras/blender
 scoop install extras/inkscape
 scoop install extras/rustdesk
 scoop install extras/keepass
-scoop install extras/keepass-plugin-keetraytotp
-scoop install extras/keepass-plugin-keepasshttp
-scoop install extras/keepass-plugin-webautotype
+# scoop install extras/keepass-plugin-keetraytotp
+# scoop install extras/keepass-plugin-keepasshttp
+# scoop install extras/keepass-plugin-webautotype => scoop install gendloopBucket/keepass-plugins
 scoop install extras/obs-studio
 scoop install extras/landrop
 scoop install extras/qtranslate
