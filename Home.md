@@ -103,7 +103,7 @@ scoop install extras/keepass
 # scoop install extras/keepass-plugin-webautotype => scoop install gendloopBucket/keepass-plugins
 scoop install extras/obs-studio
 scoop install extras/landrop
-scoop install extras/qtranslate
+# scoop install extras/qtranslate => scoop install gendloopBucket/saladict-desktop
 scoop install extras/dismplusplus
 scoop install extras/hwinfo
 # scoop install extras/deskreen
