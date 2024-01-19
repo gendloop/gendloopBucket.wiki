@@ -152,7 +152,7 @@ scoop install main/doxygen
 scoop install main/jq
 scoop install main/ruby
 scoop install main/msys2
-
+scoop install main/pandoc
 
 ```
 
