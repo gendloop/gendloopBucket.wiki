@@ -33,6 +33,9 @@ scoop config aria2-split 32
 scoop config aria2-max-connection-per-server 16
 scoop config aria2-min-split-size 4M
 
+# 设置 git
+# scoop config gh_token <token>
+
 # 或报错取消aria2
 # scoop config aria2-enabled false
 
