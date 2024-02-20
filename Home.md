@@ -194,7 +194,7 @@ sudo scoop install nonportable/winrar-np
 ```powershell
 # versions
 scoop install versions/googlechrome-beta
-scoop install versions/snipaste-beta
+# scoop install versions/snipaste-beta => scoop install gendloopBucket/snipaste
 
 ```
 
