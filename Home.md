@@ -78,7 +78,7 @@ scoop install extras/motrix
 scoop install extras/ndm
 scoop install extras/nsis
 scoop install extras/qt-creator
-scoop install extras/quicklook
+# scoop install extras/quicklook => scoop install gendloopBucket/QuickLook
 scoop install extras/scoop-completion
 scoop install extras/screentogif
 scoop install extras/sharex
