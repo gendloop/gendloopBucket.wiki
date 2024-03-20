@@ -156,6 +156,7 @@ scoop install main/jq
 scoop install main/ruby
 scoop install main/msys2
 scoop install main/pandoc
+scoop install main/dotnet-sdk
 
 ```
 
