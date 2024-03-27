@@ -218,6 +218,7 @@ git config --global http.https://github.com.proxy localhost:10809 # change to yo
 git config --global https.https://github.com.proxy localhost:10809 # change to yours
 git config --global credential.helper manager
 git config --global pull.rebase true
+git config --global init.defaultBranch main
 
 # scoop
 scoop cache rm *
