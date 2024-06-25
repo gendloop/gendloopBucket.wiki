@@ -159,6 +159,7 @@ scoop install main/ruby
 scoop install main/msys2
 scoop install main/pandoc
 scoop install main/dotnet-sdk
+scoop install main/openssh
 
 ```
 
@@ -221,6 +222,9 @@ git config --global https.https://github.com.proxy localhost:10809 # change to y
 git config --global credential.helper manager
 git config --global pull.rebase true
 git config --global init.defaultBranch main
+
+# openssh
+sudo $env:SCOOP\apps\openssh\current\install-sshd.ps1
 
 # scoop
 scoop cache rm *
