@@ -160,6 +160,7 @@ scoop install main/msys2
 scoop install main/pandoc
 scoop install main/dotnet-sdk
 scoop install main/openssh
+scoop install main/miktex
 
 ```
 
