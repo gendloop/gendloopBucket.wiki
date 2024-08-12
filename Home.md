@@ -61,7 +61,7 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 ## 四. 安装 Apps
 
-> 根据个人需要安装
+> 根据个人需要安装 (建议逐行复制安装)
 
 ### gendloopBucket
 
