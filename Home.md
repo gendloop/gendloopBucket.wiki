@@ -8,7 +8,7 @@
     或 下载 [ClashForWindows](https://github.com/gendloop/ClashForWindows), 打开 Clash For Windows.exe
 2. ~~下载 scoop 后设置 `scoop config proxy localhost:10809`~~ 
 
-## 二. 安装 Scoop
+## 二. Install Scoop
 
 ```powershell
 # 设置安装位置
@@ -43,7 +43,7 @@ scoop config aria2-min-split-size 4M
 
 ```
 
-## 三. 添加 Buckets
+## 三. Add Buckets
 
 ```powershell
 scoop bucket add gendloopBucket https://github.com/gendloop/gendloopBucket
@@ -59,7 +59,7 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 ```
 
-## 四. 安装 Apps
+## 四. Install Apps
 
 > 根据个人需要安装 (建议逐行复制安装)
 
@@ -113,6 +113,7 @@ scoop install extras/dismplusplus
 scoop install extras/hwinfo
 # scoop install extras/deskreen
 scoop install extras/copyq
+scoop install extras/mobaxterm
 
 ```
 
