@@ -114,6 +114,7 @@ scoop install extras/hwinfo
 # scoop install extras/deskreen
 scoop install extras/copyq
 scoop install extras/mobaxterm
+scoop install extras/nuclear@0.6.37
 
 ```
 
