@@ -1,12 +1,12 @@
 汇总个人需要用到的 windows下的 免费|破解 软件, 有条件请支持正版. 
-> 以下所有命令在 powershell 下执行
+> 以下所有命令在 powershell 下执行<br/>
 > Execute the following commands in PowerShell
 
 ## 一. Set Proxy
 
-1. Install [v2rayN](https://github.com/gendloop/v2rayN), run **v2rayN.exe**
+1. Install [v2rayN](https://github.com/gendloop/v2rayN), run *v2rayN.exe*
 
-    Or install [ClashForWindows](https://github.com/gendloop/ClashForWindows), run **Clash For Windows.exe**
+    Or install [ClashForWindows](https://github.com/gendloop/ClashForWindows), run *Clash For Windows.exe*
 2. ~~Set proxy `scoop config proxy localhost:10809`~~ 
 
 ## 二. Install Scoop
@@ -62,7 +62,7 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 ## 四. Install Apps
 
-> 根据个人需要安装 (建议逐行复制安装)
+> 根据个人需要安装 (建议逐行复制安装)<br/>
 > Install according to personal needs (it is recommended to install line by line).
 
 ### gendloopBucket
