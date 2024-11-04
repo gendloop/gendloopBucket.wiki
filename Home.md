@@ -148,7 +148,7 @@ scoop install main/cygwin
 scoop install main/dark
 scoop install main/innounp
 scoop install main/mysql
-# scoop install main/nodejs => scoop install gendloopBucket/nodejs@10.24.1
+scoop install main/nodejs@22.9.0
 scoop install main/perl@5.32.1.1
 scoop install main/python
 scoop install main/jenkins
