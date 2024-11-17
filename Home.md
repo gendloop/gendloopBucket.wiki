@@ -7,7 +7,7 @@
 1. Install [v2rayN](https://github.com/gendloop/v2rayN), run *v2rayN.exe*
 
     Or install [ClashForWindows](https://github.com/gendloop/ClashForWindows), run *Clash For Windows.exe*
-2. ~~Set proxy `scoop config proxy localhost:10809`~~ 
+2. Set proxy `scoop config proxy localhost:10809`
 
 ## 二. Install Scoop
 
