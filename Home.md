@@ -122,6 +122,7 @@ scoop install extras/copyq
 scoop install extras/mobaxterm
 # scoop install extras/musicplayer2@2.77.1 => scoop install gendloopBucket/MusicPlayer2
 scoop install extras/calibre
+scoop install extras/sweethome3d
 
 ```
 
