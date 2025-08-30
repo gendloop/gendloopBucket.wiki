@@ -108,7 +108,7 @@ scoop install extras/openshot
 scoop install extras/blender
 scoop install extras/inkscape
 scoop install extras/rustdesk
-scoop install extras/keepass
+# scoop install extras/keepass  => scoop install gendloopBucket/KeePass
 # scoop install extras/keepass-plugin-keetraytotp
 # scoop install extras/keepass-plugin-keepasshttp
 # scoop install extras/keepass-plugin-webautotype => scoop install gendloopBucket/keepass-plugins
