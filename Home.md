@@ -240,6 +240,9 @@ git config --global init.defaultBranch main
 # openssh
 sudo $env:SCOOP\apps\openssh\current\install-sshd.ps1
 
+# python
+python -m ensurepip --upgrade
+
 # scoop
 scoop cache rm *
 
