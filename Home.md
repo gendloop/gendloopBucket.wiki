@@ -1,4 +1,4 @@
-汇总个人需要用到的 windows下的 免费|破解 软件, 有条件请支持正版. 
+汇总个人需要用到的 windows下的 开源|免费|破解 软件, 有条件请支持正版. 
 > 以下所有命令在 powershell 下执行<br/>
 > Execute the following commands in PowerShell
 
