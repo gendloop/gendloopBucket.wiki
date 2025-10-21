@@ -236,6 +236,8 @@ git config --global https.https://github.com.proxy localhost:10809 # change to y
 git config --global credential.helper manager
 git config --global pull.rebase true
 git config --global init.defaultBranch main
+git config --global core.autocrlf true # Windows
+# git config --global core.autocrlf input # Linux/Mac
 
 # openssh
 sudo $env:SCOOP\apps\openssh\current\install-sshd.ps1
