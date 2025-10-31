@@ -238,6 +238,8 @@ git config --global pull.rebase true
 git config --global init.defaultBranch main
 git config --global core.autocrlf true # Windows
 # git config --global core.autocrlf input # Linux/Mac
+git config --global core.preloadindex true
+git config --global core.fscache true
 
 # openssh
 sudo $env:SCOOP\apps\openssh\current\install-sshd.ps1
