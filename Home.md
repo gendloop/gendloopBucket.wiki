@@ -124,6 +124,7 @@ scoop install extras/mobaxterm
 scoop install extras/calibre
 scoop install extras/sweethome3d
 scoop install extras/shotcut
+scoop install extras/libreoffice
 
 ```
 
