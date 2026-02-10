@@ -126,6 +126,7 @@ scoop install extras/sweethome3d
 scoop install extras/shotcut
 scoop install extras/libreoffice
 scoop install extras/ilspy
+scoop install extras/openoffice
 
 ```
 
