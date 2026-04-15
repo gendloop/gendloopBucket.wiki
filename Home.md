@@ -226,6 +226,9 @@ scoop install versions/googlechrome-beta
 > Configuration, etc.
 
 ```powershell
+# scoop
+scoop config gh_token PUBLIC_ACCESS_TOKEN # change to yours
+
 # vscode
 reg import "E:\UserApps\apps\vscode\current\install-context.reg"
 reg import "E:\UserApps\apps\vscode\current\install-associations.reg"
@@ -242,7 +245,7 @@ git config --global credential.helper manager
 git config --global pull.rebase true
 git config --global init.defaultBranch main
 git config --global core.autocrlf true # Windows
-# git config --global core.autocrlf input # Linux/Mac
+# git config --global core.autocrlf input # Linux|Mac
 git config --global core.preloadindex true
 git config --global core.fscache true
 
