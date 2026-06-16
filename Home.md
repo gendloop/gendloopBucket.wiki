@@ -179,6 +179,7 @@ scoop install main/openssh
 scoop install main/miktex
 scoop install main/alist
 scoop install main/qpdf
+scoop install main/ollama
 
 ```
 
