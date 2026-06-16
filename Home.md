@@ -159,7 +159,7 @@ scoop install main/cygwin
 scoop install main/dark
 scoop install main/innounp
 scoop install main/mysql
-scoop install main/nodejs@22.9.0
+scoop install main/nodejs@22.19.0
 scoop install main/perl@5.32.1.1
 scoop install main/python
 scoop install main/jenkins
@@ -222,19 +222,25 @@ scoop install versions/googlechrome-beta
 
 ```
 
-## 五. Others
+## 五. Config
 
-> Configuration, etc.
+### scoop
 
-```powershell
-# scoop
+```bash
 scoop config gh_token PUBLIC_ACCESS_TOKEN # change to yours
+scoop cache rm *
+```
 
-# vscode
+### vscode
+
+```bash
 reg import "E:\UserApps\apps\vscode\current\install-context.reg"
 reg import "E:\UserApps\apps\vscode\current\install-associations.reg"
+```
 
-# git
+### git
+
+```bash
 reg import "E:\UserApps\apps\git\current\install-context.reg"
 reg import "E:\UserApps\apps\git\current\install-file-associations.reg"
 git config --global user.name gendloop # change to yours
@@ -249,15 +255,24 @@ git config --global core.autocrlf true # Windows
 # git config --global core.autocrlf input # Linux|Mac
 git config --global core.preloadindex true
 git config --global core.fscache true
-
-# openssh
-sudo $env:SCOOP\apps\openssh\current\install-sshd.ps1
-
-# python
-python -m ensurepip --upgrade
-
-# scoop
-scoop cache rm *
-
-
 ```
+
+### openssh
+
+```bash
+sudo $env:SCOOP\apps\openssh\current\install-sshd.ps1
+```
+
+### python
+
+```bash
+python -m ensurepip --upgrade
+```
+
+### ollama
+
+```bash
+ollama pull llama3.1:8b
+ollama list
+```
+
