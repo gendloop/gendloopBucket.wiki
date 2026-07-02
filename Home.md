@@ -1,4 +1,4 @@
-汇总个人需要用到的 windows下的 开源|免费|破解 软件, 有条件请支持正版. 
+汇总个人需要用到的 windows下的 开源|免费|破解 软件, 有条件请支持正版.
 > 以下所有命令在 powershell 下执行<br/>
 > Execute the following commands in PowerShell
 
@@ -8,7 +8,8 @@
 
     Or install [ClashForWindows](https://github.com/gendloop/ClashForWindows), run *Clash For Windows.exe*.
 
-2. Set scoop proxy 
+2. Set scoop proxy
+
     ```powershell
     scoop config proxy localhost:10809  # Replace '10809' with your own port.
     ```
@@ -17,7 +18,7 @@
 
 ```powershell
 # 设置安装位置
-$env:SCOOP='E:\UserApps' 
+$env:SCOOP='E:\UserApps'
 [Environment]::SetEnvironmentVariable('SCOOP', $env:SCOOP, 'User')
 
 # 安装 scoop
@@ -71,7 +72,41 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 ### gendloopBucket
 
-[gendloopApps](https://github.com/gendloop/gendloopApps) 
+[gendloopApps](https://github.com/gendloop/gendloopApps)
+
+```powershell
+scoop install gendloopBucket/ClashForWindows
+scoop install gendloopBucket/ListaryPro
+scoop install gendloopBucket/NeatDM
+scoop install gendloopBucket/geek
+scoop install gendloopBucket/EVCapture
+scoop install gendloopBucket/DesktopCalendar
+scoop install gendloopBucket/gInk
+scoop install gendloopBucket/BeyondCompare
+scoop install gendloopBucket/NutStore
+scoop install gendloopBucket/FileConverter
+scoop install gendloopBucket/DingTalk
+scoop install gendloopBucket/AnLink
+scoop install gendloopBucket/sublime_text
+scoop install gendloopBucket/wps
+scoop install gendloopBucket/HuoRong
+scoop install gendloopBucket/FreeCAD
+scoop install gendloopBucket/Sun
+scoop install gendloopBucket/WeGame
+scoop install gendloopBucket/Rime
+scoop install gendloopBucket/ALiCloudDisk
+scoop install gendloopBucket/Umi-OCR
+scoop install gendloopBucket/PotPlayer
+scoop install gendloopBucket/KeePass
+scoop install gendloopBucket/keePass-plugins
+scoop install gendloopBucket/keePass-languages
+scoop install gendloopBucket/sogouwubi
+scoop install gendloopBucket/LeidianSimulator
+scoop install gendloopBucket/Typora
+scoop install gendloopBucket/QuickLook
+scoop install gendloopBucket/LANDropLatest
+
+```
 
 ### extras
 
@@ -199,7 +234,7 @@ scoop install main/ollama
 
 ### nonportable
 
-```powershell 
+```powershell
 # nonportable
 sudo scoop install nonportable/notepadplusplus-np
 sudo scoop install nonportable/winrar-np
@@ -275,4 +310,3 @@ python -m ensurepip --upgrade
 ollama pull llama3.1:8b
 ollama list
 ```
-
