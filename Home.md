@@ -105,6 +105,7 @@ scoop install gendloopBucket/LeidianSimulator
 scoop install gendloopBucket/Typora
 scoop install gendloopBucket/QuickLook
 scoop install gendloopBucket/LANDropLatest
+scoop install gendloopBucket/saladict-desktop
 
 ```
 
