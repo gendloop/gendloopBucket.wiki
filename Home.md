@@ -165,6 +165,7 @@ scoop install extras/ilspy
 scoop install extras/libreoffice
 scoop install extras/anydesk
 scoop install extras/carnac
+scoop install extras/clash-verge-rev
 
 ```
 
