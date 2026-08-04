@@ -127,7 +127,7 @@ scoop install extras/scoop-completion
 scoop install extras/screentogif
 scoop install extras/sharex
 scoop install extras/switchhosts
-scoop install extras/vscode
+scoop install extras/vscode@v1.126.0
 scoop install extras/wechat
 # scoop install extras/wpsoffice => scoop install gendloopBucket/wps
 scoop install extras/shadowsocks
