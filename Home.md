@@ -166,6 +166,7 @@ scoop install extras/libreoffice
 scoop install extras/anydesk
 scoop install extras/carnac
 scoop install extras/clash-verge-rev
+scoop install extras/cryptomator # need: sudo scoop install nonportable/winfsp-np
 
 ```
 
@@ -241,6 +242,7 @@ scoop install main/opencode
 # nonportable
 sudo scoop install nonportable/notepadplusplus-np
 sudo scoop install nonportable/winrar-np
+sudo scoop install nonportable/winfsp-np
 
 ```
 
