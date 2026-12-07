@@ -54,13 +54,9 @@ scoop config aria2-min-split-size 4M
 ```powershell
 scoop bucket add gendloopBucket https://github.com/gendloop/gendloopBucket
 scoop bucket add extras https://github.com/lukesampson/scoop-extras
-scoop bucket add games https://github.com/Calinou/scoop-games
 scoop bucket add java https://github.com/ScoopInstaller/Java
 scoop bucket add main https://github.com/ScoopInstaller/Main
-scoop bucket add nerd-fonts https://github.com/matthewjberger/scoop-nerd-fonts
-scoop bucket add nirsoft https://github.com/kodybrown/scoop-nirsoft
 scoop bucket add nonportable https://github.com/ScoopInstaller/Nonportable
-scoop bucket add php https://github.com/ScoopInstaller/PHP
 scoop bucket add versions https://github.com/ScoopInstaller/Versions
 
 ```
@@ -75,6 +71,7 @@ scoop bucket add versions https://github.com/ScoopInstaller/Versions
 [gendloopApps](https://github.com/gendloop/gendloopApps)
 
 ```powershell
+# gendloopBucket
 scoop install gendloopBucket/ClashForWindows
 scoop install gendloopBucket/ListaryPro
 scoop install gendloopBucket/NeatDM
@@ -106,6 +103,9 @@ scoop install gendloopBucket/Typora
 scoop install gendloopBucket/QuickLook
 scoop install gendloopBucket/LANDropLatest
 scoop install gendloopBucket/saladict-desktop
+scoop install gendloopBucket/v2rayN
+scoop install gendloopBucket/MusicPlayer2
+scoop install gendloopBucket/snipaste
 
 ```
 
@@ -115,23 +115,18 @@ scoop install gendloopBucket/saladict-desktop
 # extras
 scoop install extras/everything
 scoop install extras/fastcopy
-# scoop install extras/freecad => scoop install gendloopBucket/FreeCAD
 scoop install extras/imageglass
-# scoop install extras/listary => scoop install gendloopBucket/ListaryPro
 scoop install extras/motrix
 scoop install extras/ndm
 scoop install extras/nsis
 scoop install extras/qt-creator
-# scoop install extras/quicklook => scoop install gendloopBucket/QuickLook
 scoop install extras/scoop-completion
 scoop install extras/screentogif
 scoop install extras/sharex
 scoop install extras/switchhosts
 scoop install extras/vscode@v1.126.0
 scoop install extras/wechat
-# scoop install extras/wpsoffice => scoop install gendloopBucket/wps
 scoop install extras/shadowsocks
-# scoop install extras/v2rayn => scoop install gendloopBucket/v2rayN
 scoop install extras/spacesniffer
 scoop install extras/musescore
 scoop install extras/cloudcompare
@@ -144,19 +139,12 @@ scoop install extras/openshot
 scoop install extras/blender
 scoop install extras/inkscape
 scoop install extras/rustdesk
-# scoop install extras/keepass  => scoop install gendloopBucket/KeePass
-# scoop install extras/keepass-plugin-keetraytotp
-# scoop install extras/keepass-plugin-keepasshttp
-# scoop install extras/keepass-plugin-webautotype => scoop install gendloopBucket/keepass-plugins
 scoop install extras/obs-studio
 scoop install extras/landrop
-# scoop install extras/qtranslate => scoop install gendloopBucket/saladict-desktop
 scoop install extras/dismplusplus
 scoop install extras/hwinfo
-# scoop install extras/deskreen
 scoop install extras/copyq
 scoop install extras/mobaxterm
-# scoop install extras/musicplayer2@2.77.1 => scoop install gendloopBucket/MusicPlayer2
 scoop install extras/calibre
 scoop install extras/sweethome3d
 scoop install extras/shotcut
@@ -166,14 +154,7 @@ scoop install extras/libreoffice
 scoop install extras/anydesk
 scoop install extras/carnac
 scoop install extras/clash-verge-rev
-scoop install extras/cryptomator # need: sudo scoop install nonportable/winfsp-np
-
-```
-
-### games
-
-```powershell
-# games
+scoop install extras/cryptomator # preinstall: sudo scoop install nonportable/winfsp-np
 
 ```
 
@@ -203,9 +184,7 @@ scoop install main/python
 scoop install main/jenkins
 scoop install main/docker
 scoop install main/syncthing
-scoop install main/tesseract
-sudo scoop install tesseract-languages
-scoop reset tesseract-languages
+scoop install main/tesseract # preinstall: sudo scoop install tesseract-languages; scoop reset tesseract-languages
 scoop install main/ffmpeg
 scoop install main/doxygen
 scoop install main/jq
@@ -222,34 +201,12 @@ scoop install main/opencode
 
 ```
 
-### nerd-fonts
-
-```powershell
-# nerd-fonts
-
-```
-
-### nirsoft
-
-```powershell
-# nirsoft
-
-```
-
 ### nonportable
 
 ```powershell
 # nonportable
 sudo scoop install nonportable/notepadplusplus-np
 sudo scoop install nonportable/winrar-np
-sudo scoop install nonportable/winfsp-np
-
-```
-
-### php
-
-```powershell
-# php
 
 ```
 
@@ -258,7 +215,6 @@ sudo scoop install nonportable/winfsp-np
 ```powershell
 # versions
 scoop install versions/googlechrome-beta
-# scoop install versions/snipaste-beta => scoop install gendloopBucket/snipaste
 
 ```
 
